@@ -1,0 +1,667 @@
+.page__body {
+  min-width: 375px;
+  min-height: 100%;
+  font-family: "Fira Sans";
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 18px;
+  color: rgb(54, 58, 71);
+  margin: 0;
+  overflow-wrap: break-word;
+}
+
+h1 {
+  font-size: 22px;
+  font-family: "Montserrat";
+  font-weight: 700;
+  line-height: 30px;
+  margin: 0;
+  padding: 0;
+}
+@media (min-width: 1200px) {
+  h1 {
+    font-size: 32px;
+    font-weight: 600;
+    line-height: 40px;
+  }
+}
+
+h2 {
+  font-size: 18px;
+  font-family: "Montserrat";
+  font-weight: 700;
+  line-height: 24px;
+  margin: 0;
+  padding: 0;
+}
+@media (min-width: 1200px) {
+  h2 {
+    font-size: 26px;
+    font-weight: 600;
+    line-height: 32px;
+  }
+}
+
+p {
+  margin: 0;
+  padding: 0;
+}
+
+.wrapper {
+  max-width: 550px;
+  padding: 0 24px;
+  margin: 0 auto;
+}
+@media (min-width: 1200px) {
+  .wrapper {
+    max-width: 984px;
+    padding: 0 70px;
+  }
+}
+
+.unscrollable {
+  height: 100vh;
+  overflow: hidden;
+}
+
+.promo-review {
+  background-color: rgb(241, 243, 249);
+  margin: 0 auto;
+  box-sizing: border-box;
+  margin-bottom: 24px;
+}
+@media (min-width: 1200px) {
+  .promo-review {
+    background-color: rgb(249, 251, 255);
+    border-radius: 8px;
+    margin-bottom: 48px;
+    max-width: 984px;
+  }
+}
+
+.header-wrapper {
+  background-image: url("../../src/img/header-mobile-backgrpound.svg");
+  background-repeat: no-repeat;
+  background-position: top right;
+  max-width: 375px;
+  min-height: 148px;
+  padding: 24px;
+  padding-bottom: 14px;
+  padding-top: 170px;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+@media (min-width: 1200px) {
+  .header-wrapper {
+    max-width: 984px;
+    background-image: url("../../src/img/header-background-desktop.svg");
+    padding: 18px 0 0 48px;
+  }
+}
+
+.promo-review__title {
+  max-width: 280px;
+  margin-top: 20px;
+}
+@media (min-width: 1200px) {
+  .promo-review__title {
+    max-width: 600px;
+    margin-top: 0;
+  }
+}
+
+.promo-review__link {
+  position: relative;
+  max-width: 200px;
+  margin-left: 28px;
+  padding: 10px 0;
+  border: none;
+  background: transparent;
+  outline: none;
+  font-size: 13px;
+  line-height: 15px;
+  color: rgb(19, 144, 223);
+  text-align: start;
+  cursor: pointer;
+}
+@media (min-width: 1200px) {
+  .promo-review__link {
+    max-width: none;
+  }
+}
+
+.promo-review__link::before {
+  position: absolute;
+  content: "";
+  width: 24px;
+  height: 24px;
+  top: 13px;
+  left: -32px;
+  background-image: url("../../src/img/alert.svg");
+  background-repeat: no-repeat;
+}
+@media (min-width: 1200px) {
+  .promo-review__link::before {
+    top: 5px;
+    left: -27px;
+  }
+}
+
+.review-banner {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  padding: 20px;
+  background-color: rgb(241, 243, 249);
+  border-radius: 8px;
+}
+@media (min-width: 1200px) {
+  .review-banner {
+    flex-direction: row;
+    padding: 24px 103px;
+    gap: 24px;
+  }
+}
+
+.review-banner__description {
+  text-align: center;
+  font-family: "Montserrat";
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 22px;
+  color: rgb(54, 58, 71);
+}
+@media (min-width: 1200px) {
+  .review-banner__description {
+    font-size: 26px;
+    font-weight: 600;
+    line-height: 32px;
+  }
+}
+
+.review-banner__button {
+  box-sizing: border-box;
+  min-width: 280px;
+  max-width: 350px;
+  background-color: rgb(218, 31, 42);
+  color: rgb(255, 255, 255);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 22px;
+  border: none;
+  border-radius: 6px;
+  height: 42px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease, box-shadow 0.2s ease;
+  outline: none;
+}
+@media (min-width: 1200px) {
+  .review-banner__button {
+    min-width: 158px;
+  }
+}
+
+.review-banner__button:hover {
+  background-color: rgb(188, 27, 36);
+}
+
+.review-banner__button:active {
+  background-color: 197, 48, 56, 1;
+}
+
+.review-banner__button:focus {
+  border: 2px solid rgb(234, 141, 147);
+  background: rgb(197, 48, 56);
+}
+
+.rules {
+  margin-bottom: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+@media (min-width: 1200px) {
+  .rules {
+    margin-bottom: 48px;
+  }
+}
+
+.rules__title {
+  align-self: flex-start;
+  margin-bottom: 12px;
+}
+
+.rules__list {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 12px;
+}
+@media (min-width: 1200px) {
+  .rules__list {
+    flex-direction: row;
+    gap: 24px;
+  }
+}
+
+.rules__item {
+  display: flex;
+  gap: 8px;
+}
+@media (min-width: 1200px) {
+  .rules__item {
+    flex-direction: column;
+    gap: 12px;
+    width: 228px;
+  }
+}
+
+.rules__description {
+  max-width: 60%;
+  padding: 3px 0;
+  font-family: "Montserrat";
+  font-weight: 600;
+  align-self: center;
+}
+@media (min-width: 1200px) {
+  .rules__description {
+    max-width: none;
+  }
+}
+
+.rules-wrapper-icon {
+  position: relative;
+  width: 120px;
+  min-height: 110px;
+  background-position: right 8px bottom;
+  background-repeat: no-repeat;
+  background-color: white;
+}
+
+.icon-user {
+  background-image: url("../../src/img/rule-1.svg");
+}
+
+.icon-star {
+  background-image: url("../../src/img/rule-2.svg");
+}
+
+.icon-dialog {
+  background-image: url("../../src/img/rule-3.svg");
+}
+
+.icon-ruble {
+  background-image: url("../../src/img/rule-4.svg");
+}
+
+.icon-user::before {
+  position: absolute;
+  content: "";
+  width: 32px;
+  height: 32px;
+  top: 20px;
+  left: 0;
+  background-image: url("../../src/img/1.svg");
+  background-repeat: no-repeat;
+  background-color: white;
+}
+
+.icon-star::before {
+  position: absolute;
+  content: "";
+  width: 32px;
+  height: 32px;
+  top: 20px;
+  left: 0;
+  background-image: url("../../src/img/2.svg");
+  background-repeat: no-repeat;
+  background-color: white;
+}
+
+.icon-dialog::before {
+  position: absolute;
+  content: "";
+  width: 32px;
+  height: 32px;
+  top: 20px;
+  left: 0;
+  background-image: url("../../src/img/3.svg");
+  background-repeat: no-repeat;
+  background-color: white;
+}
+
+.icon-ruble::before {
+  position: absolute;
+  content: "";
+  width: 32px;
+  height: 32px;
+  top: 20px;
+  left: 0;
+  background-image: url("../../src/img/4.svg");
+  background-repeat: no-repeat;
+  background-color: white;
+}
+
+.features {
+  margin-top: 24px;
+  margin-bottom: 24px;
+  display: flex;
+  justify-content: center;
+  align-self: center;
+  flex-direction: column;
+}
+@media (min-width: 1200px) {
+  .features {
+    margin-top: 48px;
+    margin-bottom: 48px;
+  }
+}
+
+.features__title {
+  margin-bottom: 12px;
+}
+@media (min-width: 1200px) {
+  .features__title {
+    margin-bottom: 24px;
+  }
+}
+
+.features__list {
+  display: flex;
+  flex-direction: column;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 12px;
+}
+@media (min-width: 1200px) {
+  .features__list {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 24px;
+  }
+}
+
+.features__item {
+  position: relative;
+  min-height: 150px;
+  max-width: 550px;
+  min-width: 312px;
+  box-sizing: border-box;
+  padding: 20px;
+  background-color: rgb(241, 243, 249);
+  border-radius: 8px;
+}
+@media (min-width: 1200px) {
+  .features__item {
+    width: 312px;
+    padding: 24px;
+  }
+}
+
+.card-title {
+  font-family: "Montserrat";
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 22px;
+  margin-top: 60px;
+  margin-bottom: 8px;
+}
+
+.card-description {
+  line-height: 20px;
+}
+
+.card-like::before {
+  position: absolute;
+  content: "";
+  width: 48px;
+  height: 48px;
+  top: 20px;
+  left: 20px;
+  background-image: url("../../src/img/features-1.svg");
+  background-repeat: no-repeat;
+  background-color: rgb(241, 243, 249);
+}
+
+.card-star::before {
+  position: absolute;
+  content: "";
+  width: 48px;
+  height: 48px;
+  top: 20px;
+  left: 20px;
+  background-image: url("../../src/img/features-2.svg");
+  background-repeat: no-repeat;
+  background-color: rgb(241, 243, 249);
+}
+
+.card-smile::before {
+  position: absolute;
+  content: "";
+  width: 48px;
+  height: 48px;
+  top: 20px;
+  left: 20px;
+  background-image: url("../../src/img/features-3.svg");
+  background-repeat: no-repeat;
+  background-color: rgb(241, 243, 249);
+}
+
+.reviews-faq {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.reviews-faq__item {
+  padding: 14px;
+  background-color: rgb(249, 251, 255);
+}
+@media (min-width: 1200px) {
+  .reviews-faq__item {
+    margin-bottom: 12px;
+  }
+}
+
+.wrapper-text {
+  position: relative;
+  list-style: none;
+  font-family: "Montserrat";
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 22px;
+}
+
+summary::before {
+  position: absolute;
+  content: "";
+  width: 32px;
+  height: 32px;
+  top: 0;
+  right: 0;
+  background-image: url("../../src/img/arrow_down.svg");
+  background-repeat: no-repeat;
+  background-color: rgb(249, 251, 255);
+}
+
+.reviews-faq__item[open] > summary::before {
+  position: absolute;
+  content: "";
+  width: 32px;
+  height: 32px;
+  top: 0;
+  right: 0;
+  background-image: url("../../src/img/arrow-up.svg");
+  background-repeat: no-repeat;
+  background-color: rgb(249, 251, 255);
+}
+
+.reviews-faq__description {
+  margin-top: 8px;
+}
+
+.reviews-faq__title {
+  max-width: 267px;
+}
+@media (min-width: 1200px) {
+  .reviews-faq__title {
+    max-width: none;
+  }
+}
+
+.hidden {
+  display: none;
+}
+
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(54, 58, 71, 0.7);
+  z-index: 1000;
+}
+
+.popup {
+  position: fixed;
+  bottom: 0;
+  z-index: 2000;
+  max-height: 80%;
+  border-radius: 10px 10px 0 0;
+  background: white;
+  overflow: auto;
+  animation: slideInUp 0.5s ease-out forwards;
+}
+.popup.closing {
+  animation: slideDownRemove 0.5s ease-out forwards;
+}
+@media (min-width: 1200px) {
+  .popup {
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 630px;
+    min-height: 550px;
+    border-radius: 0;
+    overflow: hidden;
+    animation: showUp 0.5s ease-out forwards;
+  }
+  .popup.closing {
+    animation: showDown 0.5s ease-out forwards;
+  }
+}
+
+.popup__header {
+  padding: 8px 0;
+}
+
+.popup__tapbar {
+  height: 5px;
+  width: 50%;
+  margin: 0 auto;
+  background-color: rgb(241, 243, 249);
+  border-radius: 5px;
+}
+@media (min-width: 1200px) {
+  .popup__tapbar {
+    display: none;
+  }
+}
+
+.popup__body {
+  padding: 20px 24px 10px 24px;
+}
+@media (min-width: 1200px) {
+  .popup__body {
+    padding: 24px;
+  }
+}
+
+.popup__title {
+  margin-bottom: 20px;
+  letter-spacing: 0.5px;
+}
+@media (min-width: 1200px) {
+  .popup__title {
+    max-width: 400px;
+    ont-weight: 500;
+  }
+}
+
+.popup__rule {
+  margin-bottom: 8px;
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.popup__button {
+  display: none;
+}
+@media (min-width: 1200px) {
+  .popup__button {
+    display: block;
+    position: absolute;
+    appearance: none;
+    border: none;
+    background: none;
+    width: 32px;
+    height: 32px;
+    padding: 0;
+    top: 24px;
+    right: 24px;
+  }
+  .popup__button::before {
+    position: absolute;
+    content: url("../../src/img/service_close.svg");
+    inset: 0;
+    background-color: white;
+  }
+}
+
+@keyframes slideInUp {
+  from {
+    transform: translateY(100vh);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+@keyframes slideDownRemove {
+  from {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  to {
+    transform: translateY(100vh);
+    opacity: 0;
+  }
+}
+@keyframes showUp {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes showDown {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+/*# sourceMappingURL=style.css.map */

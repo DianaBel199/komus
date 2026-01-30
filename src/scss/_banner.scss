@@ -1,0 +1,73 @@
+@use 'common' as *;
+
+.review-banner {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    padding: 20px;
+    background-color: $gray-color; 
+    border-radius: 8px;
+
+    @media (min-width: $desktop-width) {
+        flex-direction: row;
+        padding: 24px 103px;
+        gap: 24px;
+
+    }
+
+
+}
+
+.review-banner__description {
+    text-align: center;
+    font-family: $montserrat;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 22px;
+    color: rgba(54, 58, 71, 1);
+
+    @media (min-width: $desktop-width) {
+        font-size: 26px;
+        font-weight: 600;
+        line-height: 32px;
+    }
+}
+
+.review-banner__button {
+    box-sizing: border-box;
+    min-width: 280px;
+    max-width: 350px;
+    background-color: rgba(218, 31, 42, 1);
+    color: rgba(255, 255, 255, 1);
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 22px;
+    border: none;
+    border-radius: 6px;
+    height: 42px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s ease, box-shadow 0.2s ease;
+    outline: none;
+
+    @media (min-width: $desktop-width) {
+        min-width: 158px;
+        
+    }
+
+}
+
+
+.review-banner__button:hover {
+    background-color: rgba(188, 27, 36, 1);
+}
+
+.review-banner__button:active {
+    background-color: (197, 48, 56, 1);
+}
+
+.review-banner__button:focus {
+    border: 2px solid rgba(234, 141, 147, 1);
+    background: rgba(197, 48, 56, 1);
+}

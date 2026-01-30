@@ -1,0 +1,141 @@
+@use 'common' as *;
+
+.rules {
+    margin-bottom: 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    @media (min-width: $desktop-width) {
+        margin-bottom: 48px;
+    }
+}
+
+.rules__title {
+   align-self: flex-start;
+    margin-bottom: 12px;
+}
+
+
+.rules__list {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    gap: 12px;
+
+    @media (min-width: $desktop-width) {
+        flex-direction: row;
+        gap: 24px;
+    }
+}
+
+.rules__item {
+    display: flex;
+    gap: 8px;
+
+    @media (min-width: $desktop-width) {
+        flex-direction: column;
+        gap: 12px;
+        width: 228px;
+    }
+
+}
+
+.rules__description {
+    max-width: 60%;
+    padding: 3px 0;
+    font-family: $montserrat;
+    font-weight: 600;
+    align-self: center;
+
+     @media (min-width: $desktop-width) {
+        max-width: none;
+    }
+
+}
+
+.rules-wrapper-icon {
+    position: relative;
+    width: 120px;
+    min-height: 110px;
+    background-position: right 8px bottom;
+    background-repeat: no-repeat;
+    background-color: white;
+
+
+}
+
+
+
+//Иконки
+
+.icon-user {
+    background-image: url("../../src/img/rule-1.svg");
+}
+
+.icon-star {
+     background-image: url("../../src/img/rule-2.svg");
+}
+
+.icon-dialog {
+    background-image: url("../../src/img/rule-3.svg");
+}
+
+.icon-ruble {
+     background-image: url("../../src/img/rule-4.svg");
+}
+
+
+// Циферки
+.icon-user::before {
+    position: absolute;
+    content: "";
+    width: 32px;
+    height: 32px;
+    top: 20px;
+    left: 0;
+    background-image: url("../../src/img/1.svg");
+    background-repeat: no-repeat;
+    background-color: white;
+    
+}
+
+.icon-star::before {
+    position: absolute;
+    content: "";
+    width: 32px;
+    height: 32px;
+    top: 20px;
+    left: 0;
+    background-image: url("../../src/img/2.svg");
+    background-repeat: no-repeat;
+    background-color: white;
+}
+
+.icon-dialog::before {
+    position: absolute;
+    content: "";
+    width: 32px;
+    height: 32px;
+    top: 20px;
+    left: 0;
+    background-image: url("../../src/img/3.svg");
+    background-repeat: no-repeat;
+    background-color: white;
+}
+
+.icon-ruble::before {
+     position: absolute;
+    content: "";
+    width: 32px;
+    height: 32px;
+    top: 20px;
+    left: 0;
+    background-image: url("../../src/img/4.svg");
+    background-repeat: no-repeat;
+    background-color: white;
+}

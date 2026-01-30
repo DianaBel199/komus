@@ -1,0 +1,66 @@
+@use 'common' as *;
+
+
+.reviews-faq {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 24px;
+
+}
+
+.reviews-faq__item {
+    padding: 14px;
+    background-color: $light-gray-color;
+    
+    @media (min-width: $desktop-width) {
+        margin-bottom: 12px;
+    }
+}
+
+.wrapper-text {
+    position: relative;
+    list-style: none;
+    font-family: $montserrat;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 22px;
+}
+
+
+summary::before {
+    position: absolute;
+    content: "";
+    width: 32px;
+    height: 32px;
+    top: 0;
+    right: 0;
+    background-image: url("../../src/img/arrow_down.svg");
+    background-repeat: no-repeat;
+    background-color: $light-gray-color;
+
+}
+
+.reviews-faq__item[open] > summary::before {
+    position: absolute;
+    content: "";
+    width: 32px;
+    height: 32px;
+    top: 0;
+    right: 0;
+    background-image: url("../../src/img/arrow-up.svg");
+    background-repeat: no-repeat;
+    background-color: $light-gray-color;
+}
+
+.reviews-faq__description {
+    margin-top: 8px;
+}
+
+.reviews-faq__title {
+    max-width: 267px;
+
+    @media (min-width: $desktop-width) {
+        max-width: none;
+    }
+}

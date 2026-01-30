@@ -1,0 +1,114 @@
+@use 'common' as *;
+
+.features {
+    margin-top: 24px;
+    margin-bottom: 24px;
+    display: flex;
+    justify-content: center;
+    align-self: center;
+    flex-direction: column;
+
+    @media (min-width: $desktop-width) {
+        margin-top: 48px;
+        margin-bottom: 48px;
+    }
+}
+
+.features__title {
+    margin-bottom: 12px;
+
+    @media (min-width: $desktop-width) {
+        margin-bottom: 24px;
+    }
+}
+
+.features__list {
+    display: flex;
+    flex-direction: column;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    gap: 12px;
+
+    @media (min-width: $desktop-width) {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 24px;
+    }
+
+}
+
+.features__item {
+    position: relative;
+    min-height: 150px;
+    max-width: 550px;
+    min-width: 312px;
+    box-sizing: border-box;
+    padding: 20px;
+    background-color: $gray-color;
+    border-radius: 8px;
+
+    @media (min-width: $desktop-width) {
+        width: 312px;
+        padding: 24px;
+    }
+
+
+}
+
+.card-title {
+    font-family: $montserrat;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 22px;
+    margin-top: 60px;
+    margin-bottom: 8px;
+}
+
+.card-description {
+    line-height: 20px;
+}
+
+// Иконки
+
+.card-like::before {
+    position: absolute;
+    content: "";
+    width: 48px;
+    height: 48px;
+    top: 20px;
+    left: 20px;
+    background-image: url("../../src/img/features-1.svg");
+    background-repeat: no-repeat;
+    background-color: $gray-color;
+    
+
+}
+
+.card-star::before {
+    position: absolute;
+    content: "";
+    width: 48px;
+    height: 48px;
+    top: 20px;
+    left: 20px;
+    background-image: url("../../src/img/features-2.svg");
+    background-repeat: no-repeat;
+    background-color: $gray-color;
+    
+
+}
+
+.card-smile::before {
+    position: absolute;
+    content: "";
+    width: 48px;
+    height: 48px;
+    top: 20px;
+    left: 20px;
+    background-image: url("../../src/img/features-3.svg");
+    background-repeat: no-repeat;
+    background-color:  $gray-color;
+    
+
+}
